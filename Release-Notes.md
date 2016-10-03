@@ -84,4 +84,4 @@ Instead, you must now use the following command:
 npm run build-dist
 ```
 
-If you want to customize the command being run (for example, to use the `--enc=prod` option), you'll have to update the `build-dist` script value in package.json.
+If you want to customize the command being run (for example, to use the `--env=prod` option), you'll have to update the `build-dist` script value in package.json.
