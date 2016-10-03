@@ -51,7 +51,7 @@ npm install --save-dev bower typings @types/node
 If you are using Node 5.x or higher, then this step is not required.
 
 ### Other changes required
-On systems where you plan to have a self-contained build, the following changes are also required:
+If you are planning ti support a self-contained build, the following changes are also required to the project:
 
 #### Add custom scripts to the package.json file
 Add the following scripts section into your package.json file, overriding any duplicate commands:
