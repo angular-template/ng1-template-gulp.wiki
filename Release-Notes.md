@@ -23,6 +23,17 @@ The `noImplicitAny` option of the Typescript compiler includes additional checks
 
 There are a few areas in Typescript where the implicit usage of `any` is valid, so an additional compiler option `suppressImplicitAnyIndexErrors` is also enabled by default, which causes these exceptional usages to be allowed.
 
+While this may seem like a more restrictive change, the intention is to actually reduce the amount of typing done by developers by enabling support for type inference. Currently, the TSLint rules enforce that types must be specific everywhere, even in places where the compiler can infer the type. In a future update, we will disable the option, but still prevent usage of `any` by enabling `noImplicitAny` by default.
+This will remove the need for code like this:
+```typescript
+let productName: string = 'Angular';
+```
+
+and allow this instead:
+```typescript
+let productName = 'Angular';
+```
+
 ### Impact
 **This is a potentially breaking change.** If you are using code that implicitly uses the `any` type, this update will cause the Typescript build to fail. To fix, you will need to correct all the Typescript compiler errors.
 
