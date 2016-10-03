@@ -1,7 +1,19 @@
 # Installation
+To install the latest version
 ```sh
 npm uninstall --save-dev ng1-template-gulp
 npm install --save-dev ng1-template-gulp
+```
+
+To install a specific version (example: 1.2.0)
+```sh
+npm uninstall --save-dev ng1-template-gulp
+npm install --save-dev ng1-template-gulp@1.2.0
+```
+
+Verify the correct version of the package is installed by running the following command:
+```sh
+npm list ng1-template-gulp
 ```
 
 # 1.2.0
