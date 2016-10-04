@@ -16,6 +16,28 @@ Verify the correct version of the package is installed by running the following 
 npm list ng1-template-gulp
 ```
 
+# 1.3.0
+This release adds support for placing image files in module folders. These images could be specific to the entire module or a feature in the module, so placing it under the module folder will make more sense than in the `assets/images` folder.
+
+Images placed under a module's folder will be copied under the `images/<module name>` folder in the same structure. For example:
+
+|Source image location|Output location|
+|---------------------|---------------|
+|`client/modules/<module name>/`|`images/<module name>/`|
+|`client/modules/<module name>/images`|`images/<module name>/images`|
+|`client/modules/common/dashboard/`|`images/common/dashboard`|
+
+A new configuration preference has been added to enable or disable this feature.
+
+```typescript
+config.preferences.addModuleImagesToStaticFiles = true;
+```
+
+The feature is enabled by default.
+
+## Impact
+If you are already using images under module folders and have a custom configuration to handle them, then this setting will cause side effects. You will need to adjust your setting or disable this feature by setting the `addModuleImagesToStaticFiles` preference to false.
+
 # 1.2.0
 
 ## Typescript compiler `noImplicitAny` option enabled by default
