@@ -16,8 +16,10 @@ Verify the correct version of the package is installed by running the following 
 npm list ng1-template-gulp
 ```
 
-# 1.4.0 beta
+# 1.4.0
 This release adds several features and fixes, and includes breaking changes. Please see the impact of each change to understand what breaks.
+
+> Note: This update needs to be used in conjunction with the 1.1.0 update of the ng1-template-core Bower package.
 
 ## Changes in UI concepts
 There are several changes to the default UI conventions used by the template.
@@ -60,7 +62,7 @@ This update adds convention to allow for one level of layout nesting without cha
 This update enforces that all layouts (other than master layouts) should have their Typescript file names suffixed with `.layout`, in addition to the existing convention that they must be placed under a `<module name>/layouts/<layout name>` folder.
 
 #### Impact on existing code
-*Potentially breaking.* If you have layouts that do not have the `.layouyt` suffix, you will need to rename the file to have it or update the configuration to ignore the convention.
+*Potentially breaking.* If you have layouts that do not have the `.layout` suffix, you will need to rename the file to have it or update the configuration to ignore the convention.
 
 ### Master pages
 Just like with layouts, pages can be nested in each other to any level. However, this would require a configuration change to ensure that the parent page code is executed before the child page.
@@ -84,7 +86,7 @@ config.staticFiles.files['text-files'] = (rootFolder: string) => ({
 None
 
 ## Improved TSLint output
-This update improves the TSLint output by using the `tslint-stylish` reporter instread of the `verbose` one.
+This update improves the TSLint output by using the `tslint-stylish` reporter instead of the `verbose` one.
 
 # 1.3.0
 This release adds support for placing image files in module folders. These images could be specific to the entire module or a feature in the module, so placing it under the module folder will make more sense than in the `assets/images` folder.
