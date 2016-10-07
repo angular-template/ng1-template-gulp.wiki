@@ -5,10 +5,10 @@ npm uninstall --save-dev ng1-template-gulp
 npm install --save-dev ng1-template-gulp
 ```
 
-To install a specific version (example: 1.2.0)
+To install a specific version (example: 1.4.0)
 ```sh
 npm uninstall --save-dev ng1-template-gulp
-npm install --save-dev ng1-template-gulp@1.2.0
+npm install --save-dev ng1-template-gulp@1.4.0
 ```
 
 Verify the correct version of the package is installed by running the following command:
@@ -19,7 +19,7 @@ npm list ng1-template-gulp
 # 1.4.0
 This release adds several features and fixes, and includes breaking changes. Please see the impact of each change to understand what breaks.
 
-> Note: This update needs to be used in conjunction with the 1.1.0 update of the ng1-template-core Bower package.
+> Note: This update needs to be used in conjunction with the [1.1.0 update](https://github.com/angular-template/ng1-template-core/wiki/Release-Notes#110) of the ng1-template-core Bower package.
 
 ## Changes in UI concepts
 There are several changes to the default UI conventions used by the template.
